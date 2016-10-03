@@ -1,0 +1,1 @@
+![](https://github.com/MeihanChen/Ramh/blob/master/Raspberry%20Pi%203%20-%20Model%20B%20-%20ARMv8%20with%201G%20RAM%20ID_%203055%20-%20$39.95%20_%20Adafruit%20Industries,%20Unique%20&%20fun%20DIY%20electronics%20and%20kits_files/2885-06.jpg?raw=true)Welcome to the Ramh wiki!
