@@ -1,4 +1,5 @@
 Chen Meihan, Lanxiang Wang, Dickinson, Kelly S. Cheng, Xianqi
+
 1.project objective  and what you expect to see.
 The objective for this project is to connect the Raspberry Pi to the internet wirelessly. We expect the Raspberry Pi to be able to connect to the internet so we can find out information in the future.
 
