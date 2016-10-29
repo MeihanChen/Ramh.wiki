@@ -4,10 +4,15 @@ Chen Meihan, Lanxiang Wang, Dickinson, Kelly S. Cheng, Xianqi
 The objective for this project is to connect the Raspberry Pi to the internet wirelessly. We expect the Raspberry Pi to be able to connect to the internet so we can find out information in the future.
 
 2.We need to set up serial USB cable
+
 MacOS X 10.9 to 10.11 https://www.adafruit.com/product/954
+
 Search for terminal and type screen /dev/cu.
+
 Raspberry pi log in. 
+
 Type cd /etc/wpa_supplicant/
+
 Need ssid and password
 
 3.setup procedure
