@@ -20,5 +20,6 @@ To set up for this project, we must first have the Raspeberry Pi ready to be con
 
 4.Summary and FAQ 
 To summarize the process of how to setup tusecurewireless on raspberry Pi, you need the required materials ﴾which are listed above﴿. When you do the process of setup, we can use either one of the basic or grass and looks to be colorful. You can know what is PA connection with SSID and the passcode. Using your own access ID and the password in this process. Don’t forget to change TUid in identity in network. How to write key. We need pay more attention on write right key and passcode. 
+
 FAQ
 Does WP is only particular photo we need to look? What is the meaning of 16l e-type pipe? Can you use other machinery besides the Raspberry Pi to set up tusecrewireless? 
