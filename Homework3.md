@@ -21,5 +21,5 @@ sudo python main.py in it. When AlexaPi and Raspberry pi connect each other, you
 To summarize the process of how to set up AlexaPi on Raspberry Pi, you need he required materials (which are listed above). When you format your SD card, make sure to select overwrite erase to format the SD card. To make sure to check the port of your raspberry pi first before you start your putty. Make sure to follow every step, if any step is missing, the program would not work. If your website origin shows nothing on the browser, you need to start all over again and make sure to follow all the steps.
 FAQ
 
-1.	Can you use other machinery besides the Amazon Alexa service to make Raspberry Pi speak?
-2.	What the meaning of GPIO 18? 
+1.Can you use other machinery besides the Amazon Alexa service to make Raspberry Pi speak?
+2.What the meaning of GPIO 18? 
