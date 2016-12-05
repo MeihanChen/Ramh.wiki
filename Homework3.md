@@ -1,4 +1,5 @@
 Michael Joseph Brosius,  Meihan Chen,  Yang Ma,  Blake R Revello
+
 1.Project objective and what you expect to see.
 
 The objective for this project is to connect the Alexa. We expect the Raspberry Pi to be able to connect to the website so we can find out Raspberry Pi can use natural language to answer questions from Amazon Alexa service in the future. 
