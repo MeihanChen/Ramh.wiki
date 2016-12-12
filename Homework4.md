@@ -1,11 +1,12 @@
 Michael Joseph Brosius, Meihan Chen, Yang Ma, Blake R Revello
-1. Project objective and what you expect to see. 
+
+**1. Project objective and what you expect to see.** 
 
 MQTT basically means that one device can communicate to many devices and many devices can communicate with one device. It is used for small devices.
 
 The objective for this project is your Raspberry Pi can communicate with another raspberry pi. We expect the Raspberry Pi to be able to connect to the MQTT, so we can find out Raspberry Pi can use it to communicate with another Raspberry in the future.
 
-2.We need to set up 
+**2.We need to set up **
 
 1. Your raspberry pi
 2. A friend with a raspberry pi
@@ -13,7 +14,7 @@ The objective for this project is your Raspberry Pi can communicate with another
 4. a way to connect your raspberry pi to the same wifi internet as your computer
 5. The program: puTTy configuration- to communicate with the raspberry pi
 
-3. Setup and Test Procedures
+**3. Setup and Test Procedures**
 1.     Connect the Raspberry Pi to a Windows computer using the usb serial cable.
 2.     Find the IP address of your Raspberry Pi and enter it into the device manager.
 3.     Open putty
@@ -39,7 +40,7 @@ a.     python subscriber.py and
 b.     python  publisher.py
 9.     in the publisher screen, change the message line (saying hello putty) to another message.
 10.  You can change the topic (the line saying test), so the conversation is somewhat more private, as the only people who enter the topic into the subscriber screen can see the message sent by the publisher.
-4.Summary and FAQ
+**4.Summary and FAQ**
 
 1. If sudo apt-get install mosquitto git python-pip does not work, then press sudo apt-get dist-upgrade.
 2. If any step is missing, then the whole thing need to be restart. So make sure to follow all the steps.
