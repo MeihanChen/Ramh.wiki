@@ -6,7 +6,7 @@ Michael Joseph Brosius, Meihan Chen, Yang Ma, Blake R Revello
 
 2.The objective for this project is your Raspberry Pi can communicate with another raspberry pi. We expect the Raspberry Pi to be able to connect to the MQTT, so we can find out Raspberry Pi can use it to communicate with another Raspberry in the future.
 
-**2.We need to set up **
+**2.We need to set up**
 
 1. Your raspberry pi
 2. A friend with a raspberry pi
