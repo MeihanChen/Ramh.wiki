@@ -26,41 +26,41 @@ Michael Joseph Brosius, Meihan Chen, Yang Ma, Blake R Revello
 
 5.     Line by line, copy and paste this code into putty
 
-a.     mkdir mosquitto
+       a.     mkdir mosquitto
 
-b.     cd mosquitto
+       b.     cd mosquitto
 
-c.     wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
+       c.     wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
 
-d.     sudo apt-key add mosquitto-repo.gpg.key
+       d.     sudo apt-key add mosquitto-repo.gpg.key
 
-e.     cd /etc/apt/sources.list.d/
+       e.     cd /etc/apt/sources.list.d/
 
-f.      sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
+       f.      sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
 
-g.     sudo apt-get install mosquitto git python-pip
+       g.     sudo apt-get install mosquitto git python-pip
 
 6.     next, enter “service mosquitto status” making sure the result says it is active and connected.
 
 7.     Line by line, enter
 
-a.     sudo pip install paho-mqtt
+       a.     sudo pip install paho-mqtt
 
-b.     cd /home/pi/mosquitto
+       b.     cd /home/pi/mosquitto
 
-c.     git clone https://github.com/pradeesi/MQTT_Broker_On_Raspberry_Pi
+       c.     git clone https://github.com/pradeesi/MQTT_Broker_On_Raspberry_Pi
 
-d.     cd MQTT_Broker_On_Raspberry_Pi
+       d.     cd MQTT_Broker_On_Raspberry_Pi
 
-e.     nano  publisher.py
+       e.     nano  publisher.py
 
-f.      nano subscriber.py
+       f.      nano subscriber.py
 
 8.     in two separate putty screens with mosquito installed, enter the following separate codes 
 
-a.     python subscriber.py and
+      a.     python subscriber.py and
 
-b.     python  publisher.py
+      b.     python  publisher.py
 
 9.     in the publisher screen, change the message line (saying hello putty) to another message.
 
